@@ -1,0 +1,2 @@
+# Sentiment-Based-Product-Clustering-Using-KMeans-Hierarchical-and-DBSCAN-Algorithms
+The problem we focus on in this project is how to automatically group products based on the sentiment of their reviews. By clustering reviews into categories such as positive, negative, and mixed, businesses can quickly understand customer opinions and improve their services, while customers can make better purchase decisions.
